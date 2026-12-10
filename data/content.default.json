@@ -1,0 +1,418 @@
+{
+  "settings": {
+    "siteName": "GRENADE",
+    "tagline": "360° Advertising Agency",
+    "logo": "",
+    "logoLight": "",
+    "favicon": "",
+    "seoTitle": "GRENADE | 360° Advertising Agency για ΜμΕ στην Αττική",
+    "seoDescription": "Strategy, branding, social media, video και websites για μικρομεσαίες επιχειρήσεις. Η GRENADE κάνει το brand σου να κάνει BOOM.",
+    "ogImage": "",
+    "colorPrimary": "#1e9bff",
+    "colorAccent": "#D74086",
+    "colorDark": "#000000",
+    "headerCtaText": "Let's talk",
+    "mobileBarEnabled": true
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "360° Advertising Agency · Αττική",
+      "titleLine1": "Κάνουμε το brand σου",
+      "titleHighlight": "να κάνει BOOM.",
+      "subtitle": "Strategy first, explosion next. Branding, social media, video και websites για μικρομεσαίες επιχειρήσεις που θέλουν να ακουστούν δυνατά.",
+      "ctaPrimaryText": "Let's BOOM",
+      "ctaPrimaryLink": "/contact",
+      "ctaSecondaryText": "Δες τη δουλειά μας",
+      "ctaSecondaryLink": "/work",
+      "image": ""
+    },
+    "marquee": [
+      { "text": "Social Media" },
+      { "text": "Branding" },
+      { "text": "Video & Reels" },
+      { "text": "Websites & E-shops" },
+      { "text": "Paid Ads" },
+      { "text": "Strategy" },
+      { "text": "GEO / AI Search" }
+    ],
+    "intro": {
+      "eyebrow": "Who we are",
+      "title": "Boutique agency. Full-service αποτέλεσμα.",
+      "text": "Δεν είμαστε το agency των 50 ατόμων και των 10 meetings. Είμαστε μια μικρή, δεμένη ομάδα που μιλάει απευθείας μαζί σου, ξέρει το brand σου απ' έξω και φτιάχνει content που φέρνει αποτέλεσμα, όχι απλώς likes.",
+      "linkText": "Γνώρισέ μας",
+      "link": "/about"
+    },
+    "servicesTitle": "Ό,τι χρειάζεται το brand σου για να εκραγεί.",
+    "workTitle": "Brands που έκαναν BOOM.",
+    "showProcess": true,
+    "showPricingTeaser": true,
+    "showBlog": true,
+    "cta": {
+      "title": "Ready to BOOM?",
+      "text": "Πες μας για την επιχείρησή σου και μέσα σε 1 εργάσιμη μέρα σου στέλνουμε μια πρώτη πρόταση. Χωρίς δέσμευση, χωρίς ψιλά γράμματα.",
+      "buttonText": "Ζήτα πρόταση",
+      "link": "/contact"
+    }
+  },
+  "stats": [
+    { "value": "2023", "label": "Ξεκινήσαμε το BOOM" },
+    { "value": "360°", "label": "Όλα τα services κάτω από μία στέγη" },
+    { "value": "4", "label": "Πλατφόρμες σε κάθε social πακέτο" }
+  ],
+  "process": {
+    "eyebrow": "How we work",
+    "title": "Από το brief στο BOOM σε 4 βήματα.",
+    "items": [
+      { "title": "Brief", "text": "Γνωριζόμαστε, μαθαίνουμε την επιχείρησή σου, τους στόχους και το κοινό σου." },
+      { "title": "Strategy", "text": "Στήνουμε το plan: τι λέμε, σε ποιον, πού και πόσο συχνά." },
+      { "title": "Create", "text": "Design, video και copy που μένουν πιστά στο brand σου." },
+      { "title": "BOOM & Report", "text": "Ανεβάζουμε, μετράμε και σου δίνουμε καθαρό report με το τι δούλεψε." }
+    ]
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Όλα όσα χρειάζεται το brand σου. Σε ένα σημείο.",
+    "intro": "Από το πρώτο logo μέχρι το καθημερινό content, αναλαμβάνουμε όλη την εικόνα σου. Διάλεξε ένα service ή άφησέ μας το full package.",
+    "items": [
+      {
+        "slug": "social-media-management",
+        "icon": "social",
+        "title": "Social Media Management",
+        "short": "Content calendar, posts και community management σε Instagram, Facebook, TikTok και LinkedIn.",
+        "intro": "Τα social σου δεν θέλουν απλώς «κάτι να ανέβει». Θέλουν στρατηγική, συνέπεια και content που μιλάει στη γλώσσα κάθε πλατφόρμας.",
+        "body": "## Τι κάνουμε\nΣτήνουμε μηνιαίο **content calendar** με βάση τους στόχους σου, σχεδιάζουμε τα posts, γράφουμε το copy και τα ανεβάζουμε την κατάλληλη ώρα. Κάθε post προσαρμόζεται **natively** σε κάθε πλατφόρμα: άλλο format στο TikTok, άλλο tone στο LinkedIn.\n\n## Για ποιον είναι\nΓια επιχειρήσεις που ξέρουν ότι πρέπει να είναι online, αλλά δεν έχουν τον χρόνο ή την ομάδα να το κάνουν σωστά και σταθερά.\n\n## Πώς μετράμε\nΚάθε πακέτο έχει **report** με reach, engagement και ό,τι δούλεψε καλύτερα, ώστε ο επόμενος μήνας να είναι ακόμα πιο δυνατός.",
+        "deliverables": "Μηνιαίο content calendar\nΣχεδιασμός posts & stories\nCopywriting & hashtags\nScheduling σε 4 πλατφόρμες\nNative προσαρμογή ανά πλατφόρμα\nReport απόδοσης",
+        "faq": [
+          { "q": "Πόσο διαρκεί η ελάχιστη συνεργασία;", "a": "Τα social πακέτα ξεκινούν από 3 μήνες, γιατί τόσο χρειάζεται για να χτιστεί συνέπεια και να φανούν πραγματικά αποτελέσματα." },
+          { "q": "Θα εγκρίνω το content πριν ανέβει;", "a": "Ναι. Κάθε μήνα σου παρουσιάζουμε το calendar και τα posts και ανεβαίνουν μόνο αφού τα εγκρίνεις." },
+          { "q": "Μπορώ να έχω μόνο Instagram;", "a": "Φυσικά. Φτιάχνουμε και custom πακέτα για όσες πλατφόρμες χρειάζεσαι." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "video-production",
+        "icon": "video",
+        "title": "Video & Photo Production",
+        "short": "Reels, short-form video και φωτογράφιση. Από το script και το γύρισμα μέχρι το μοντάζ.",
+        "intro": "Το video είναι το format που σταματάει το scroll. Το αναλαμβάνουμε ολόκληρο, από την ιδέα μέχρι το τελικό export.",
+        "body": "## Τι κάνουμε\nΓράφουμε **scripts**, οργανώνουμε το γύρισμα, κινηματογραφούμε στον χώρο σου και κάνουμε **μοντάζ** με music, subtitles και motion graphics στο ύφος του brand σου.\n\n## Reels που δουλεύουν\nΤα πρώτα 2 δευτερόλεπτα κρίνουν τα πάντα. Γι' αυτό κάθε video ξεκινά με δυνατό **hook** και είναι φτιαγμένο για vertical προβολή.\n\n## Φωτογράφιση\nProduct shots, χώροι, ομάδα: φωτογραφίες που δίνουν στο brand σου επαγγελματική εικόνα σε site και social.",
+        "deliverables": "Concept & scripts\nΓύρισμα στον χώρο σου\nΜοντάζ με music & subtitles\nVertical & horizontal formats\nΦωτογράφιση προϊόντων & χώρων\nΜηνιαία video πακέτα",
+        "faq": [
+          { "q": "Μπορώ να σας στείλω δικό μου υλικό για μοντάζ;", "a": "Ναι. Έχουμε και πακέτα μόνο για μοντάζ, όπου εσύ τραβάς και εμείς κάνουμε το editing." },
+          { "q": "Πόσα videos μπορώ να έχω τον μήνα;", "a": "Έχουμε πακέτα για 4 ή 8 videos τον μήνα, αλλά φτιάχνουμε και custom ποσότητες." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "branding",
+        "icon": "brand",
+        "title": "Branding & Εταιρική Ταυτότητα",
+        "short": "Logo, χρώματα, τυπογραφία και εφαρμογές που δίνουν στο brand σου χαρακτήρα.",
+        "intro": "Ένα δυνατό brand αναγνωρίζεται πριν καν διαβάσεις το όνομα. Χτίζουμε ταυτότητες που μένουν στο μυαλό.",
+        "body": "## Τι κάνουμε\nΞεκινάμε από το **ποιος είσαι** και ποιον θέλεις να προσεγγίσεις. Μετά σχεδιάζουμε logo, palette, typography και τις εφαρμογές που χρειάζεσαι: κάρτες, letterhead, social templates, signage.\n\n## Rebranding\nΑν το brand σου «μεγάλωσε» και η εικόνα του έμεινε πίσω, κάνουμε rebranding χωρίς να χαθεί ό,τι αναγνωρίσιμο έχεις ήδη χτίσει. Μπορούμε να στήσουμε και **sub-brands** για νέες υπηρεσίες.\n\n## Brand guidelines\nΣου παραδίδουμε οδηγό χρήσης, ώστε το brand σου να δείχνει ίδιο παντού, όποιος κι αν το χρησιμοποιεί.",
+        "deliverables": "Logo design\nColor palette & typography\nBrand guidelines\nΕπαγγελματικές κάρτες & letterhead\nSocial media templates\nRebranding & sub-brands",
+        "faq": [
+          { "q": "Πόσες προτάσεις logo θα δω;", "a": "Παρουσιάζουμε αρχικές κατευθύνσεις και τις εξελίσσουμε μαζί σου μέχρι το τελικό αποτέλεσμα." },
+          { "q": "Υπάρχει έκπτωση αν πάρω και social πακέτο;", "a": "Ναι, το branding έχει έκπτωση όταν συνδυάζεται με μηνιαίο πακέτο. Ρώτα μας για λεπτομέρειες." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "websites-eshops",
+        "icon": "web",
+        "title": "Websites & E-shops",
+        "short": "Γρήγορα, μοντέρνα sites και e-shops που δουλεύουν τέλεια σε κινητό και desktop.",
+        "intro": "Το site σου είναι ο πωλητής σου 24/7. Τον θέλουμε γρήγορο, πειστικό και εύκολο στη χρήση.",
+        "body": "## Τι κάνουμε\nΣχεδιάζουμε και στήνουμε **εταιρικά sites, landing pages και e-shops** με mobile-first λογική. Επιλέγουμε την πλατφόρμα που ταιριάζει στις ανάγκες και στο budget σου.\n\n## E-shops\nΣτήσιμο καταστήματος, ανέβασμα προϊόντων, πληρωμές με κάρτα ή αντικαταβολή και όλα όσα χρειάζεται για να ξεκινήσεις να πουλάς.\n\n## Μετά το launch\nΜε τη μηνιαία **συντήρηση** αναλαμβάνουμε ενημερώσεις, νέα προϊόντα και αλλαγές, για να μη χρειάζεται να ασχολείσαι εσύ.",
+        "deliverables": "Σχεδιασμός UI/UX\nMobile-first ανάπτυξη\nE-shop setup & προϊόντα\nΒασικό SEO\nΣύνδεση με social & analytics\nΜηνιαία συντήρηση",
+        "faq": [
+          { "q": "Σε ποια πλατφόρμα φτιάχνετε sites;", "a": "Επιλέγουμε ανάλογα με το project: από custom λύσεις μέχρι Wix ή WordPress. Σου προτείνουμε ό,τι είναι πιο πρακτικό για σένα." },
+          { "q": "Μπορώ να αλλάζω μόνος μου το περιεχόμενο;", "a": "Ναι. Σου δίνουμε εύκολο τρόπο διαχείρισης και σου δείχνουμε πώς δουλεύει." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "paid-ads",
+        "icon": "ads",
+        "title": "Paid Ads",
+        "short": "Καμπάνιες σε Meta και Google με σωστό targeting, testing και καθαρό reporting.",
+        "intro": "Το organic χτίζει brand. Τα ads φέρνουν αποτελέσματα εδώ και τώρα. Τα στήνουμε έτσι ώστε κάθε ευρώ να μετράει.",
+        "body": "## Τι κάνουμε\nΣτήνουμε καμπάνιες σε **Meta (Facebook & Instagram)** και **Google Ads**, ορίζουμε κοινό, φτιάχνουμε τα creatives και παρακολουθούμε την απόδοση καθημερινά.\n\n## Testing & optimization\nΔοκιμάζουμε διαφορετικά μηνύματα και visuals (**A/B testing**) και ρίχνουμε το budget εκεί που φέρνει αποτέλεσμα.\n\n## Reporting\nΚαθαρά νούμερα, χωρίς jargon: πόσα ξόδεψες, τι πήρες πίσω και τι αλλάζουμε τον επόμενο μήνα.",
+        "deliverables": "Στρατηγική καμπάνιας\nAudience targeting\nAd creatives & copy\nMeta & Google Ads setup\nA/B testing\nΜηνιαίο report",
+        "faq": [
+          { "q": "Πόσο budget χρειάζομαι για ads;", "a": "Εξαρτάται από τον στόχο και την αγορά σου. Στην πρώτη μας συζήτηση σου προτείνουμε ένα ρεαλιστικό ξεκίνημα." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "digital-strategy",
+        "icon": "strategy",
+        "title": "Digital Strategy",
+        "short": "Ανάλυση ανταγωνισμού, target audience και plan επικοινωνίας που έχει λογική.",
+        "intro": "Strategy first, πάντα. Πριν φτιάξουμε οτιδήποτε, ξεκαθαρίζουμε τι θέλεις να πετύχεις και πώς θα φτάσουμε εκεί.",
+        "body": "## Τι κάνουμε\nΑναλύουμε την αγορά, τον **ανταγωνισμό** και το κοινό σου και στήνουμε ένα plan επικοινωνίας με ξεκάθαρους στόχους και KPIs.\n\n## Γιατί έχει σημασία\nΧωρίς στρατηγική, το content είναι απλώς θόρυβος. Με στρατηγική, κάθε post, video και καμπάνια έχει λόγο ύπαρξης.\n\n## Email marketing\nΣτήνουμε και newsletters που κρατούν το κοινό σου κοντά και φέρνουν επαναλαμβανόμενες πωλήσεις.",
+        "deliverables": "Ανάλυση ανταγωνισμού\nTarget audience & personas\nTone of voice\nPlan επικοινωνίας & KPIs\nEmail marketing\nQuarterly review",
+        "faq": [
+          { "q": "Μπορώ να πάρω μόνο τη στρατηγική και να την υλοποιήσω εγώ;", "a": "Ναι. Η στρατηγική μπορεί να είναι ξεχωριστό project, με πλάνο που μπορεί να εφαρμόσει και η δική σου ομάδα." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "geo-ai-search",
+        "icon": "ai",
+        "title": "GEO / AI Search Visibility",
+        "short": "Κάνουμε το brand σου να εμφανίζεται και στις απαντήσεις των AI assistants.",
+        "intro": "Όλο και περισσότεροι ρωτάνε το ChatGPT, το Claude ή το Gemini αντί να ψάξουν στο Google. Το brand σου εμφανίζεται εκεί;",
+        "body": "## Τι είναι το GEO\nΤο **Generative Engine Optimization** είναι το «SEO» της εποχής του AI: φροντίζει ώστε το brand σου να αναφέρεται όταν κάποιος ζητά από ένα AI assistant πρόταση στον χώρο σου.\n\n## Τι κάνουμε\nΕλέγχουμε πώς σε «βλέπουν» σήμερα τα AI εργαλεία, βελτιώνουμε το περιεχόμενο του site σου ώστε να είναι σαφές και αξιόπιστο και ενισχύουμε την παρουσία σου σε πηγές που διαβάζουν τα AI.\n\n## Γιατί τώρα\nΌσο νωρίτερα χτίσεις παρουσία, τόσο μεγαλύτερο το προβάδισμα απέναντι στον ανταγωνισμό.",
+        "deliverables": "AI visibility audit\nΒελτιστοποίηση περιεχομένου site\nStructured data\nΠαρουσία σε αξιόπιστες πηγές\nΠαρακολούθηση αναφορών",
+        "faq": [
+          { "q": "Αντικαθιστά το GEO το κλασικό SEO;", "a": "Όχι, το συμπληρώνει. Ένα καλά δομημένο site βοηθά και στο Google και στα AI εργαλεία." }
+        ],
+        "image": ""
+      },
+      {
+        "slug": "print-events",
+        "icon": "print",
+        "title": "Print & Event Design",
+        "short": "Κάρτες, φυλλάδια, banners και υλικό για εκθέσεις και events.",
+        "intro": "Το brand σου πρέπει να δείχνει το ίδιο δυνατό και offline: στο τραπέζι μιας συνάντησης, στο περίπτερο μιας έκθεσης, στη βιτρίνα σου.",
+        "body": "## Τι κάνουμε\nΣχεδιάζουμε **έντυπο υλικό** (κάρτες, φυλλάδια, καταλόγους, μενού, packaging) και υλικό για **εκθέσεις και events**: banners, roll-ups, περίπτερα και signage.\n\n## Από το design στην εκτύπωση\nΠαραδίδουμε αρχεία έτοιμα για τυπογραφείο και, αν θέλεις, συντονίζουμε και την παραγωγή.",
+        "deliverables": "Επαγγελματικές κάρτες\nΦυλλάδια & κατάλογοι\nBanners & roll-ups\nΥλικό εκθέσεων\nSignage & packaging",
+        "faq": [],
+        "image": ""
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Our work",
+    "title": "Brands που έκαναν BOOM.",
+    "intro": "Μια γεύση από projects που αγαπήσαμε: branding, social, video και websites για επιχειρήσεις σαν τη δική σου.",
+    "categories": [
+      { "name": "Branding" },
+      { "name": "Social Media" },
+      { "name": "Video" },
+      { "name": "Websites" }
+    ],
+    "items": [
+      {
+        "slug": "joho-facilities-rebranding",
+        "title": "JOHO Facilities: Rebranding & Sub-brands",
+        "client": "JOHO Facilities",
+        "category": "Branding",
+        "year": "2024",
+        "image": "",
+        "summary": "Πλήρες rebranding και δημιουργία τριών sub-brands με ενιαία οπτική ταυτότητα.",
+        "challenge": "Η JOHO Facilities μεγάλωνε σε νέες υπηρεσίες και χρειαζόταν μια ταυτότητα που να τις χωράει όλες, χωρίς να χάνει την αναγνωρισιμότητά της.",
+        "solution": "Κάναμε rebranding του κεντρικού brand και σχεδιάσαμε τα sub-brands JF Cleaning, JF Solution BNB και JF Consumables, με κοινή οπτική γλώσσα και ξεκάθαρη ιεραρχία.",
+        "results": "",
+        "services": "Rebranding\nSub-brand design\nBrand guidelines",
+        "gallery": [],
+        "link": "",
+        "featured": true
+      },
+      {
+        "slug": "joho-facilities-website",
+        "title": "JOHO Facilities: Website & Management",
+        "client": "JOHO Facilities",
+        "category": "Websites",
+        "year": "2024",
+        "image": "",
+        "summary": "Σχεδιασμός και κατασκευή εταιρικού website, με μηνιαία διαχείριση.",
+        "challenge": "Μετά το rebranding, η online παρουσία έπρεπε να ακολουθήσει τη νέα εικόνα και να παρουσιάζει καθαρά όλες τις υπηρεσίες.",
+        "solution": "Στήσαμε νέο εταιρικό site στο νέο brand και αναλάβαμε τη μηνιαία διαχείρισή του.",
+        "results": "",
+        "services": "Web design\nΑνάπτυξη website\nΜηνιαία διαχείριση",
+        "gallery": [],
+        "link": "",
+        "featured": false
+      },
+      {
+        "slug": "boho-nails-content",
+        "title": "Boho Nails: Content Strategy",
+        "client": "Boho Nails",
+        "category": "Social Media",
+        "year": "2025",
+        "image": "",
+        "summary": "Μηνιαία στρατηγική περιεχομένου με 8 posts και 8 videos τον μήνα.",
+        "challenge": "Ένα nail studio σε έναν πολύ ανταγωνιστικό χώρο, που ήθελε να ξεχωρίσει με σταθερή και ποιοτική παρουσία.",
+        "solution": "Στήσαμε μηνιαίο content strategy με θεματικές, και παράγουμε κάθε μήνα posts και short-form videos στην αισθητική του studio.",
+        "results": "",
+        "services": "Content strategy\nSocial media management\nVideo production",
+        "gallery": [],
+        "link": "",
+        "featured": false
+      },
+      {
+        "slug": "barbagiannis-video",
+        "title": "Μπαρμπαγιάννης: Video Content",
+        "client": "Μπαρμπαγιάννης",
+        "category": "Video",
+        "year": "2025",
+        "image": "",
+        "summary": "Παραγωγή short-form video και posts για σταθερή παρουσία στα social.",
+        "challenge": "Η επιχείρηση χρειαζόταν συνεχή ροή από video content χωρίς να απασχολεί την ομάδα της.",
+        "solution": "Αναλάβαμε όλη την παραγωγή: ιδέες, γυρίσματα, μοντάζ και posts, με 8 videos και 8 posts τον μήνα.",
+        "results": "",
+        "services": "Video production\nΜοντάζ\nSocial media posts",
+        "gallery": [],
+        "link": "",
+        "featured": true
+      },
+      {
+        "slug": "casa-gold-eshop",
+        "title": "Casa Gold: Jewelry E-shop",
+        "client": "Casa Gold",
+        "category": "Websites",
+        "year": "2026",
+        "image": "",
+        "summary": "Ηλεκτρονικό κατάστημα κοσμημάτων με πληρωμές με κάρτα και αντικαταβολή.",
+        "challenge": "Ένα κοσμηματοπωλείο που ξεκινούσε online από το μηδέν και ήθελε ένα e-shop που θα μπορεί να διαχειρίζεται και μόνο του.",
+        "solution": "Στήνουμε το e-shop από την αρχή, με τα πρώτα προϊόντα και εύκολη διαχείριση για τα επόμενα.",
+        "results": "",
+        "services": "E-shop setup\nΑνέβασμα προϊόντων\nΠληρωμές & αποστολές",
+        "gallery": [],
+        "link": "",
+        "featured": false
+      },
+      {
+        "slug": "magda-lingerie-eshop",
+        "title": "Magda Lingerie: E-shop & Maintenance",
+        "client": "Magda Lingerie & Clothes",
+        "category": "Websites",
+        "year": "2026",
+        "image": "",
+        "summary": "Κατασκευή e-shop και μηνιαία συντήρηση με ανέβασμα νέων προϊόντων.",
+        "challenge": "Η ιδιοκτήτρια ήθελε online κατάστημα αλλά όχι τη δουλειά της καθημερινής διαχείρισης.",
+        "solution": "Φτιάξαμε το e-shop και αναλαμβάνουμε κάθε μήνα το ανέβασμα των νέων προϊόντων και την παρακολούθηση.",
+        "results": "",
+        "services": "E-shop design\nΜηνιαία συντήρηση\nProduct uploads",
+        "gallery": [],
+        "link": "",
+        "featured": true
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Καθαρές τιμές. Zero surprises.",
+    "intro": "Διάλεξε το πακέτο που σου ταιριάζει ή ζήτα μας custom πρόταση. Όλες οι τιμές είναι χωρίς ΦΠΑ 24%.",
+    "showPrices": true,
+    "groups": [
+      {
+        "title": "Social Media Packages",
+        "intro": "Ελάχιστη διάρκεια 3 μήνες. Όλα τα πακέτα καλύπτουν Instagram, Facebook, TikTok και LinkedIn, με native προσαρμογή ανά πλατφόρμα.",
+        "layout": "cards",
+        "items": [
+          { "name": "Ignite", "price": "250€", "period": "/μήνα", "features": "8 posts × 4 πλατφόρμες\nNative προσαρμογή\nΣυνοπτικό report ανά τρίμηνο", "highlight": false, "ctaText": "Θέλω το Ignite" },
+          { "name": "Blast", "price": "350€", "period": "/μήνα", "features": "12 posts × 4 πλατφόρμες\nDigital strategy\nΑναλυτικό report ανά τρίμηνο", "highlight": true, "ctaText": "Θέλω το Blast" },
+          { "name": "Detonate", "price": "500€", "period": "/μήνα", "features": "16 posts × 4 πλατφόρμες\nΑνάλυση ανταγωνισμού\nΜηνιαίο αναλυτικό report", "highlight": false, "ctaText": "Θέλω το Detonate" }
+        ]
+      },
+      {
+        "title": "Video",
+        "intro": "Μοντάζ σε δικό σου υλικό ή full παραγωγή από εμάς: script, γύρισμα, μοντάζ.",
+        "layout": "list",
+        "items": [
+          { "name": "Μοντάζ 1 video", "price": "60€", "period": "", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "Full παραγωγή 1 video", "price": "170€", "period": "", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "4 videos / μήνα: μοντάζ", "price": "200€", "period": "/μήνα", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "4 videos / μήνα: full παραγωγή", "price": "550€", "period": "/μήνα", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "8 videos / μήνα: μοντάζ", "price": "360€", "period": "/μήνα", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "8 videos / μήνα: full παραγωγή", "price": "950€", "period": "/μήνα", "features": "", "highlight": true, "ctaText": "" }
+        ]
+      },
+      {
+        "title": "Branding & Design",
+        "intro": "Έκπτωση 20% στο branding όταν το συνδυάζεις με μηνιαίο πακέτο.",
+        "layout": "list",
+        "items": [
+          { "name": "Επαγγελματική κάρτα (design & mockup)", "price": "80€", "period": "", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "Logo design", "price": "600€", "period": "", "features": "", "highlight": false, "ctaText": "" },
+          { "name": "Logo + εταιρική ταυτότητα", "price": "από 1.000€", "period": "", "features": "", "highlight": true, "ctaText": "" }
+        ]
+      }
+    ],
+    "note": "Χρειάζεσαι κάτι διαφορετικό; Φτιάχνουμε custom πακέτα σε όλες τις κατηγορίες: social + video, μόνο video ή μόνο page management."
+  },
+  "about": {
+    "eyebrow": "About us",
+    "title": "Μικρή ομάδα. Μεγάλος θόρυβος.",
+    "intro": "Η GRENADE ξεκίνησε το 2023 με μια απλή ιδέα: οι μικρομεσαίες επιχειρήσεις αξίζουν marketing επιπέδου μεγάλου agency, χωρίς την απρόσωπη εμπειρία ενός μεγάλου agency.",
+    "story": "Είμαστε μια boutique 360° advertising agency με έδρα την Αττική. Δουλεύουμε remote και με πελάτες σε όλη την Ελλάδα.\n\nΑπό το logo μέχρι το τελευταίο reel, κρατάμε όλη την εικόνα του brand σου κάτω από μία στέγη, με έναν άνθρωπο επικοινωνίας και καθαρά reports. Το όνομά μας; Μια χειροβομβίδα κάνει ένα πράγμα: τραβάει την προσοχή όλων. Αυτό κάνουμε κι εμείς για το brand σου.",
+    "image": "",
+    "values": [
+      { "title": "Strategy first", "text": "Κανένα post χωρίς λόγο. Πρώτα το plan, μετά η έκρηξη." },
+      { "title": "One point of contact", "text": "Μιλάς απευθείας με τους ανθρώπους που κάνουν τη δουλειά. Όχι με account managers που αλλάζουν κάθε μήνα." },
+      { "title": "No fluff", "text": "Καθαρές τιμές, καθαρά reports, καθαρή κουβέντα." },
+      { "title": "Bold by default", "text": "Δεν φτιάχνουμε «ασφαλές» content που δεν το θυμάται κανείς." }
+    ],
+    "team": [
+      { "name": "Ολυμπία", "role": "Co-founder · Strategy, Client Management & Design", "bio": "Στο marketing από τα 17. Αναλαμβάνει τη στρατηγική, την επικοινωνία με τους πελάτες και το creative direction.", "photo": "" },
+      { "name": "Νίκος", "role": "Co-founder · Video & Photo Production", "bio": "Ο άνθρωπος πίσω από την κάμερα: γυρίσματα, φωτογραφίες, livestreaming και μοντάζ.", "photo": "" }
+    ]
+  },
+  "grenaid": {
+    "eyebrow": "Gren-AID",
+    "title": "Κάνουμε θόρυβο και για καλό σκοπό.",
+    "intro": "Το Gren-AID είναι η CSR πρωτοβουλία της GRENADE. Δίνουμε τις δημιουργικές μας δυνάμεις σε οργανώσεις που κάνουν σπουδαία δουλειά.",
+    "body": "## Πώς ξεκίνησε\nΠιστεύουμε ότι το marketing μπορεί να κάνει καλό και πέρα από τις πωλήσεις. Γι' αυτό κάθε χρόνο αφιερώνουμε χρόνο και δημιουργικότητα σε φορείς που το χρειάζονται.\n\n## Straycare.gr\nΗ πρώτη μας συνεργασία είναι με το **Straycare.gr**, που φροντίζει τα αδέσποτα ζώα. Τους στηρίζουμε με content και επικοινωνία, ώστε να φτάνει το μήνυμά τους σε περισσότερους ανθρώπους.\n\n## Θες να συνεργαστούμε;\nΑν είσαι οργάνωση ή φορέας με κοινωνικό έργο, στείλε μας μήνυμα. Δεν μπορούμε να πούμε ναι σε όλους, αλλά διαβάζουμε κάθε πρόταση.",
+    "image": "",
+    "partners": [
+      { "name": "Straycare.gr", "text": "Φροντίδα και προστασία αδέσποτων ζώων.", "link": "https://straycare.gr", "logo": "" }
+    ]
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Tips, trends & BOOM ideas.",
+    "intro": "Πρακτικά άρθρα για social media, branding και digital marketing, γραμμένα για επιχειρήσεις, όχι για marketers.",
+    "posts": [
+      {
+        "slug": "ti-einai-to-geo",
+        "title": "Τι είναι το GEO και γιατί αφορά την επιχείρησή σου",
+        "date": "2026-12-01",
+        "category": "AI & Search",
+        "cover": "",
+        "excerpt": "Οι πελάτες σου δεν ψάχνουν πια μόνο στο Google. Ρωτάνε και τα AI assistants. Δες πώς θα σε βρουν κι εκεί.",
+        "body": "Μέχρι πρόσφατα, για να σε βρει κάποιος online, έπρεπε να εμφανίζεσαι στο Google. Σήμερα όλο και περισσότεροι ρωτάνε απευθείας ένα **AI assistant**: «Πρότεινέ μου ένα καλό nail studio στο Περιστέρι» ή «ποιο agency να διαλέξω για social media;».\n\n## Τι σημαίνει GEO\nΤο **Generative Engine Optimization** είναι το σύνολο των κινήσεων που κάνουν το brand σου πιο πιθανό να αναφερθεί σε τέτοιες απαντήσεις.\n\n## 3 πράγματα που μπορείς να κάνεις από σήμερα\n- Γράψε στο site σου **καθαρά** τι κάνεις, για ποιον και πού.\n- Κράτα ενημερωμένο το **Google Business Profile** σου.\n- Ζήτα από ικανοποιημένους πελάτες να αφήσουν **κριτικές**.\n\n## Το συμπέρασμα\nΤο GEO δεν αντικαθιστά το SEO, το συμπληρώνει. Όσο νωρίτερα ξεκινήσεις, τόσο μεγαλύτερο προβάδισμα θα έχεις.",
+        "published": true
+      },
+      {
+        "slug": "reels-i-posts",
+        "title": "Reels ή posts; Τι χρειάζεται τελικά το brand σου",
+        "date": "2026-11-20",
+        "category": "Social Media",
+        "cover": "",
+        "excerpt": "Το αιώνιο δίλημμα των social. Η απάντηση είναι πιο απλή απ' όσο νομίζεις: χρειάζεσαι και τα δύο, για διαφορετικό λόγο.",
+        "body": "Ένα από τα πρώτα πράγματα που μας ρωτάνε οι πελάτες είναι: «Να κάνουμε reels ή απλά posts;».\n\n## Τα reels φέρνουν νέο κοινό\nΤο short-form video είναι το format που οι πλατφόρμες δείχνουν σε ανθρώπους που **δεν σε ακολουθούν ακόμα**. Είναι το εργαλείο σου για reach.\n\n## Τα posts χτίζουν εμπιστοσύνη\nΤα carousels και τα static posts είναι ιδανικά για πληροφορία: τιμές, προϊόντα, πριν/μετά, tips. Εκεί ο επισκέπτης αποφασίζει αν θα σε εμπιστευτεί.\n\n## Το σωστό mix\nΓια τις περισσότερες ΜμΕ, ένα καλό ξεκίνημα είναι **8 posts και 4 reels τον μήνα**, δηλαδή 3 δημοσιεύσεις την εβδομάδα. Αρκετό για συνέπεια, χωρίς να χάνεται η ποιότητα.",
+        "published": true
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Ready to BOOM?",
+    "text": "Πες μας για την επιχείρησή σου και θα σου απαντήσουμε μέσα σε 1 εργάσιμη μέρα με μια πρώτη πρόταση.",
+    "email": "info@grenade.gr",
+    "phone": "",
+    "address": "Αττική, Ελλάδα",
+    "hours": "Δευτέρα–Παρασκευή, 09:00–17:00",
+    "formEnabled": true,
+    "formServices": "Social Media\nVideo & Photo\nBranding\nWebsite / E-shop\nPaid Ads\nΚάτι άλλο",
+    "successMessage": "BOOM! Το μήνυμά σου στάλθηκε. Θα επικοινωνήσουμε μαζί σου σύντομα."
+  },
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": "",
+    "linkedin": "",
+    "youtube": ""
+  },
+  "footer": {
+    "text": "360° advertising agency για επιχειρήσεις που θέλουν να ακουστούν.",
+    "copyright": "GRENADE. All rights reserved."
+  },
+  "legal": {
+    "privacyTitle": "Πολιτική Απορρήτου",
+    "privacy": "Τελευταία ενημέρωση: Δεκέμβριος 2026\n\n## Ποιοι είμαστε\nΗ GRENADE (ατομική επιχείρηση) είναι υπεύθυνη επεξεργασίας για τα δεδομένα που συλλέγονται μέσω αυτού του website. Για οποιοδήποτε θέμα σχετικά με τα δεδομένα σου, επικοινώνησε μαζί μας στο email που αναφέρεται στη σελίδα Επικοινωνίας.\n\n## Ποια δεδομένα συλλέγουμε\nΜόνο όσα μας δίνεις μέσω της φόρμας επικοινωνίας: όνομα, email, τηλέφωνο, εταιρεία και το μήνυμά σου.\n\n## Γιατί τα χρησιμοποιούμε\nΑποκλειστικά για να απαντήσουμε στο αίτημά σου και να σου στείλουμε την πρότασή μας. Δεν τα πουλάμε και δεν τα μοιραζόμαστε με τρίτους για διαφημιστικούς σκοπούς.\n\n## Πόσο τα κρατάμε\nΓια όσο διάστημα χρειάζεται για την επικοινωνία μας ή για όσο προβλέπει ο νόμος. Μπορείς να ζητήσεις τη διαγραφή τους οποιαδήποτε στιγμή.\n\n## Cookies\nΑυτό το website δεν χρησιμοποιεί cookies παρακολούθησης ή διαφημιστικά cookies.\n\n## Τα δικαιώματά σου\nΈχεις δικαίωμα πρόσβασης, διόρθωσης, διαγραφής και εναντίωσης στην επεξεργασία των δεδομένων σου, καθώς και δικαίωμα υποβολής καταγγελίας στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (www.dpa.gr)."
+  }
+}

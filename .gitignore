@@ -1,0 +1,9 @@
+# Δεδομένα που αλλάζουν από το admin στον server: ΔΕΝ μπαίνουν στο Git
+data/config.php
+data/messages.php
+data/backups/*.json
+uploads/*
+!uploads/.htaccess
+!uploads/.keep
+*.tmp*
+.DS_Store

@@ -1,0 +1,8 @@
+# Μόνο εικόνες — καμία εκτέλεση κώδικα
+Options -Indexes
+<FilesMatch "\.(php\d?|phtml|phar|pl|py|cgi|sh|shtml|html?|svg|js)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
